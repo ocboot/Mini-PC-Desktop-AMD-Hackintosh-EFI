@@ -1,0 +1,36 @@
+{
+  "repo": "Mini-PC-Desktop-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Desktop",
+  "display_name": "Mini PC Desktop AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Mini PC Desktop AMD (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "amd",
+    "mini",
+    "pc"
+  ],
+  "models": [
+    {
+      "rel": "台式机/AMD/迷你主机/ECS A300AM4-T15",
+      "slug": "ecs-a300am4-t15-efi",
+      "title_en": "ECS A300AM4-T15",
+      "folder": "ECS-A300AM4-T15",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/迷你主机/Maxtang FP650",
+      "slug": "maxtang-fp650-efi",
+      "title_en": "Maxtang FP650",
+      "folder": "Maxtang-FP650",
+      "version": "1.0.8"
+    }
+  ]
+}
