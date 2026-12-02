@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **ECS A300AM4-T15** — [EFI Download](https://github.com/ocboot/Mini-PC-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ECS-A300AM4-T15-EFI.7z) · [Details](https://ocboot.com/ecs-a300am4-t15-efi/)
-- **Maxtang FP650** — [EFI Download](https://github.com/ocboot/Mini-PC-Desktop-AMD-Hackintosh-EFI/releases/download/latest/Maxtang-FP650-EFI.7z) · [Details](https://ocboot.com/maxtang-fp650-efi/)
+- **ECS A300AM4-T15** — [EFI Download](https://github.com/ocboot/Mini-PC-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ECS-A300AM4-T15-EFI.7z) · [Details](https://ocboot.com/ecs-a300am4-t15-hackintosh-efi/)
+- **Maxtang FP650** — [EFI Download](https://github.com/ocboot/Mini-PC-Desktop-AMD-Hackintosh-EFI/releases/download/latest/Maxtang-FP650-EFI.7z) · [Details](https://ocboot.com/maxtang-fp650-hackintosh-efi/)
 
 ## Installation Guide
 
